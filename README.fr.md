@@ -8,7 +8,7 @@ Elle utilise la même API que l'application officielle **Bouygues Telecom - Entr
 
 ## Prérequis
 
-- Home Assistant 2025.2 ou plus récent
+- Home Assistant 2026.11 ou plus récent
 - Un identifiant de l'espace client Bouygues Telecom Entreprises (`espaceclient.bouyguestelecom-entreprises.fr`), en vue **utilisateur**. Les offres Pro gérées sur `mon-compte.bouyguestelecom.fr` ne sont pas prises en charge.
 
 ## Installation

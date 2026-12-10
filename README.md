@@ -8,7 +8,7 @@ It uses the same API as the official **Bouygues Telecom - Entreprises** app. The
 
 ## Requirements
 
-- Home Assistant 2025.2 or later
+- Home Assistant 2026.11 or later
 - A login for the Bouygues Telecom Entreprises customer area (`espaceclient.bouyguestelecom-entreprises.fr`) with the **user** view of the line. Pro offers managed on `mon-compte.bouyguestelecom.fr` are not supported.
 
 ## Installation
