@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Sign in with the login and password of the Bouygues Telecom Entreprises customer area (user view).",
+        "data": {
+          "username": "[%key:common::config_flow::data::username%]",
+          "password": "[%key:common::config_flow::data::password%]"
+        },
+        "data_description": {
+          "username": "Login of the customer area, as used in the Bouygues Telecom - Entreprises app.",
+          "password": "Password of the customer area."
+        }
+      },
+      "reauth_confirm": {
+        "title": "[%key:common::config_flow::title::reauth%]",
+        "description": "The password of {username} is no longer accepted. Enter the current one.",
+        "data": {
+          "password": "[%key:common::config_flow::data::password%]"
+        },
+        "data_description": {
+          "password": "Password of the customer area."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "[%key:common::config_flow::error::invalid_auth%]",
+      "cannot_connect": "[%key:common::config_flow::error::cannot_connect%]",
+      "unknown": "[%key:common::config_flow::error::unknown%]"
+    },
+    "abort": {
+      "already_configured": "[%key:common::config_flow::abort::already_configured_account%]",
+      "reauth_successful": "[%key:common::config_flow::abort::reauth_successful%]"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "data": { "name": "Data used" },
+      "voice": { "name": "Calls" },
+      "sms": { "name": "SMS sent" },
+      "out_of_bundle": { "name": "Out of bundle" },
+      "out_of_bundle_data": { "name": "Out of bundle data" },
+      "out_of_bundle_voice": { "name": "Out of bundle calls" },
+      "out_of_bundle_sms": { "name": "Out of bundle SMS" },
+      "cycle_start": { "name": "Cycle start" },
+      "cycle_end": { "name": "Cycle end" },
+      "invoice_date": { "name": "Next invoice" },
+      "last_update": { "name": "Last update" }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "The customer area refused the login or password."
+    },
+    "update_failed": {
+      "message": "Could not read the consumption: {error}"
+    }
+  }
+}

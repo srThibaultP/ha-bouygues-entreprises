@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Sign in with the login and password of the Bouygues Telecom Entreprises customer area (user view).",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        },
+        "data_description": {
+          "username": "Login of the customer area, as used in the Bouygues Telecom - Entreprises app.",
+          "password": "Password of the customer area."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate integration",
+        "description": "The password of {username} is no longer accepted. Enter the current one.",
+        "data": {
+          "password": "Password"
+        },
+        "data_description": {
+          "password": "Password of the customer area."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid authentication",
+      "cannot_connect": "Failed to connect",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "Account is already configured",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "data": { "name": "Data used" },
+      "voice": { "name": "Calls" },
+      "sms": { "name": "SMS sent" },
+      "out_of_bundle": { "name": "Out of bundle" },
+      "out_of_bundle_data": { "name": "Out of bundle data" },
+      "out_of_bundle_voice": { "name": "Out of bundle calls" },
+      "out_of_bundle_sms": { "name": "Out of bundle SMS" },
+      "cycle_start": { "name": "Cycle start" },
+      "cycle_end": { "name": "Cycle end" },
+      "invoice_date": { "name": "Next invoice" },
+      "last_update": { "name": "Last update" }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "The customer area refused the login or password."
+    },
+    "update_failed": {
+      "message": "Could not read the consumption: {error}"
+    }
+  }
+}

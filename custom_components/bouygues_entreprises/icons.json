@@ -1,0 +1,17 @@
+{
+  "entity": {
+    "sensor": {
+      "data": { "default": "mdi:swap-vertical" },
+      "voice": { "default": "mdi:phone" },
+      "sms": { "default": "mdi:message-text" },
+      "out_of_bundle": { "default": "mdi:cash-plus" },
+      "out_of_bundle_data": { "default": "mdi:cash-plus" },
+      "out_of_bundle_voice": { "default": "mdi:cash-plus" },
+      "out_of_bundle_sms": { "default": "mdi:cash-plus" },
+      "cycle_start": { "default": "mdi:calendar-start" },
+      "cycle_end": { "default": "mdi:calendar-end" },
+      "invoice_date": { "default": "mdi:receipt-text" },
+      "last_update": { "default": "mdi:update" }
+    }
+  }
+}
