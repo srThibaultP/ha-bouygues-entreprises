@@ -1,0 +1,81 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Connectez-vous avec l'identifiant et le mot de passe de l'espace client Bouygues Telecom Entreprises (vue utilisateur).",
+        "data": {
+          "username": "Identifiant",
+          "password": "Mot de passe"
+        },
+        "data_description": {
+          "username": "Identifiant de l'espace client, le même que dans l'application Bouygues Telecom - Entreprises.",
+          "password": "Mot de passe de l'espace client."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Réauthentifier l'intégration",
+        "description": "Le mot de passe de {username} n'est plus accepté. Saisissez le mot de passe actuel.",
+        "data": {
+          "password": "Mot de passe"
+        },
+        "data_description": {
+          "password": "Mot de passe de l'espace client."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Authentification invalide",
+      "cannot_connect": "Échec de connexion",
+      "unknown": "Erreur inattendue"
+    },
+    "abort": {
+      "already_configured": "Le compte est déjà configuré",
+      "reauth_successful": "La réauthentification a réussi"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "data": {
+        "name": "Data consommée"
+      },
+      "voice": {
+        "name": "Appels"
+      },
+      "sms": {
+        "name": "SMS envoyés"
+      },
+      "out_of_bundle": {
+        "name": "Hors forfait"
+      },
+      "out_of_bundle_data": {
+        "name": "Hors forfait data"
+      },
+      "out_of_bundle_voice": {
+        "name": "Hors forfait appels"
+      },
+      "out_of_bundle_sms": {
+        "name": "Hors forfait SMS"
+      },
+      "cycle_start": {
+        "name": "Début du cycle"
+      },
+      "cycle_end": {
+        "name": "Fin du cycle"
+      },
+      "invoice_date": {
+        "name": "Prochaine facture"
+      },
+      "last_update": {
+        "name": "Dernière mise à jour"
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "L'espace client a refusé l'identifiant ou le mot de passe."
+    },
+    "update_failed": {
+      "message": "Impossible de lire la consommation : {error}"
+    }
+  }
+}
