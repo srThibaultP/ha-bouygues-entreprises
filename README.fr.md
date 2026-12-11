@@ -43,7 +43,7 @@ L'API ne donne que la consommation, pas l'enveloppe du forfait. Pour une jauge, 
 
 ## Avertissement
 
-Ce projet n'est ni affilié à Bouygues Telecom ni approuvé par Bouygues Telecom. « Bouygues Telecom » est une marque de son propriétaire, citée seulement pour nommer le service auquel l'intégration se connecte.
+Ce projet n'est ni affilié à Bouygues Telecom ni approuvé par Bouygues Telecom. « Bouygues Telecom » et l'icône (celle de l'appli officielle « Bouygues Telecom - Entreprises ») sont des marques de leur propriétaire, utilisées seulement pour identifier le service auquel l'intégration se connecte. Voir [NOTICE](NOTICE).
 
 ## Licence
 
