@@ -1,0 +1,8 @@
+Bouygues Telecom Entreprises for Home Assistant
+
+The brand icon (icon.png and custom_components/bouygues_entreprises/brand/icon*.png)
+is the icon of the official "Bouygues Telecom - Entreprises" Android app. It is a
+trademark of Bouygues Telecom and is used only to identify the service the
+integration connects to. It is not covered by the Apache License 2.0 of this project.
+
+This project is not affiliated with or endorsed by Bouygues Telecom.

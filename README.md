@@ -49,7 +49,7 @@ Diagnostics include the raw answer of the customer area, with the login, passwor
 
 ## Disclaimer
 
-This project is not affiliated with or endorsed by Bouygues Telecom. "Bouygues Telecom" is a trademark of its owner, used here only to name the service the integration connects to.
+This project is not affiliated with or endorsed by Bouygues Telecom. "Bouygues Telecom" and the brand icon (the icon of the official "Bouygues Telecom - Entreprises" app) are trademarks of their owner, used here only to identify the service the integration connects to. See [NOTICE](NOTICE).
 
 ## License
 
